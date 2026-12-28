@@ -1,0 +1,126 @@
+/* The colors of Orbel, by role. Made from tokens.json and tokens.dark.json: change those first. */
+
+:root {
+  color-scheme: light dark;
+
+  --orbel-color-background-page: #FFFFFF;
+  --orbel-color-background-raised: #FFFFFF;
+  --orbel-color-background-sunken: #F4F4F5;
+  --orbel-color-text-default: #0C0C0D;
+  --orbel-color-text-muted: #5F6065;
+  --orbel-color-text-link: #0C0C0D;
+  --orbel-color-border-divider: #E4E4E6;
+  --orbel-color-border-control: #7A7B80;
+  --orbel-color-border-selected: #0C0C0D;
+  --orbel-color-focus-ring: #0C0C0D;
+  --orbel-color-action-primary-background: #0C0C0D;
+  --orbel-color-action-primary-hover: #2C2C30;
+  --orbel-color-action-primary-pressed: #5F6065;
+  --orbel-color-action-primary-text: #FFFFFF;
+  --orbel-color-action-secondary-background: #F4F4F5;
+  --orbel-color-action-secondary-hover: #ECECEE;
+  --orbel-color-action-secondary-pressed: #E4E4E6;
+  --orbel-color-action-secondary-text: #0C0C0D;
+  --orbel-color-feedback-info-background: #F4F4F5;
+  --orbel-color-feedback-info-text: #0C0C0D;
+  --orbel-color-feedback-info-icon: #0C0C0D;
+  --orbel-color-feedback-info-glyph: #FFFFFF;
+  --orbel-color-feedback-success-background: #F4F4F5;
+  --orbel-color-feedback-success-text: #0C0C0D;
+  --orbel-color-feedback-success-icon: #0F7A4A;
+  --orbel-color-feedback-success-glyph: #FFFFFF;
+  --orbel-color-feedback-warning-background: #F4F4F5;
+  --orbel-color-feedback-warning-text: #0C0C0D;
+  --orbel-color-feedback-warning-icon: #F5B301;
+  --orbel-color-feedback-warning-glyph: #0C0C0D;
+  --orbel-color-feedback-danger-background: #F4F4F5;
+  --orbel-color-feedback-danger-text: #0C0C0D;
+  --orbel-color-feedback-danger-icon: #C4161C;
+  --orbel-color-feedback-danger-glyph: #FFFFFF;
+  --orbel-color-disabled-background: #ECECEE;
+  --orbel-color-disabled-text: #7A7B80;
+  --orbel-color-brand-shell: #0C0C0D;
+  --orbel-color-brand-band: #9A9BA0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --orbel-color-background-page: #0C0C0D;
+    --orbel-color-background-raised: #161618;
+    --orbel-color-background-sunken: #1F1F22;
+    --orbel-color-text-default: #FFFFFF;
+    --orbel-color-text-muted: #A6A7AC;
+    --orbel-color-text-link: #FFFFFF;
+    --orbel-color-border-divider: #2C2C30;
+    --orbel-color-border-selected: #FFFFFF;
+    --orbel-color-focus-ring: #FFFFFF;
+    --orbel-color-action-primary-background: #FFFFFF;
+    --orbel-color-action-primary-hover: #E4E4E6;
+    --orbel-color-action-primary-pressed: #A6A7AC;
+    --orbel-color-action-primary-text: #0C0C0D;
+    --orbel-color-action-secondary-background: #1F1F22;
+    --orbel-color-action-secondary-hover: #2C2C30;
+    --orbel-color-action-secondary-pressed: #2C2C30;
+    --orbel-color-action-secondary-text: #FFFFFF;
+    --orbel-color-feedback-info-background: #1F1F22;
+    --orbel-color-feedback-info-text: #FFFFFF;
+    --orbel-color-feedback-info-icon: #FFFFFF;
+    --orbel-color-feedback-info-glyph: #0C0C0D;
+    --orbel-color-feedback-success-background: #1F1F22;
+    --orbel-color-feedback-success-text: #FFFFFF;
+    --orbel-color-feedback-success-icon: #2FBF7F;
+    --orbel-color-feedback-success-glyph: #0C0C0D;
+    --orbel-color-feedback-warning-background: #1F1F22;
+    --orbel-color-feedback-warning-text: #FFFFFF;
+    --orbel-color-feedback-warning-icon: #FFD24A;
+    --orbel-color-feedback-danger-background: #1F1F22;
+    --orbel-color-feedback-danger-text: #FFFFFF;
+    --orbel-color-feedback-danger-icon: #FF5A4F;
+    --orbel-color-feedback-danger-glyph: #0C0C0D;
+    --orbel-color-disabled-background: #1F1F22;
+    --orbel-color-brand-shell: #F4F4F5;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --orbel-color-background-page: #0C0C0D;
+  --orbel-color-background-raised: #161618;
+  --orbel-color-background-sunken: #1F1F22;
+  --orbel-color-text-default: #FFFFFF;
+  --orbel-color-text-muted: #A6A7AC;
+  --orbel-color-text-link: #FFFFFF;
+  --orbel-color-border-divider: #2C2C30;
+  --orbel-color-border-selected: #FFFFFF;
+  --orbel-color-focus-ring: #FFFFFF;
+  --orbel-color-action-primary-background: #FFFFFF;
+  --orbel-color-action-primary-hover: #E4E4E6;
+  --orbel-color-action-primary-pressed: #A6A7AC;
+  --orbel-color-action-primary-text: #0C0C0D;
+  --orbel-color-action-secondary-background: #1F1F22;
+  --orbel-color-action-secondary-hover: #2C2C30;
+  --orbel-color-action-secondary-pressed: #2C2C30;
+  --orbel-color-action-secondary-text: #FFFFFF;
+  --orbel-color-feedback-info-background: #1F1F22;
+  --orbel-color-feedback-info-text: #FFFFFF;
+  --orbel-color-feedback-info-icon: #FFFFFF;
+  --orbel-color-feedback-info-glyph: #0C0C0D;
+  --orbel-color-feedback-success-background: #1F1F22;
+  --orbel-color-feedback-success-text: #FFFFFF;
+  --orbel-color-feedback-success-icon: #2FBF7F;
+  --orbel-color-feedback-success-glyph: #0C0C0D;
+  --orbel-color-feedback-warning-background: #1F1F22;
+  --orbel-color-feedback-warning-text: #FFFFFF;
+  --orbel-color-feedback-warning-icon: #FFD24A;
+  --orbel-color-feedback-danger-background: #1F1F22;
+  --orbel-color-feedback-danger-text: #FFFFFF;
+  --orbel-color-feedback-danger-icon: #FF5A4F;
+  --orbel-color-feedback-danger-glyph: #0C0C0D;
+  --orbel-color-disabled-background: #1F1F22;
+  --orbel-color-brand-shell: #F4F4F5;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
