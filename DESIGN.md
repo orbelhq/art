@@ -146,7 +146,8 @@ The shapes come from the shell: large round curves cut by a clean band. The radi
 - **Products:** Orbel Station, Orbel Capsule, Orbel CLI. The mascot is Orbi.
 - **Buttons:** a verb and what it does, such as "Create a project". Never "OK".
 - **Errors:** say what failed, then what to do next.
-- **Headline:** "Production APIs, domain by domain."
+- **Slogan:** "You write the rules. Your API keeps them."
+- **Line under the slogan:** "The open source framework for production APIs"
 
 ## Components
 
