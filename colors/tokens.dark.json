@@ -1,0 +1,168 @@
+{
+  "color": {
+    "$type": "color",
+    "background": {
+      "page": {
+        "$value": "{color.neutral.1000}",
+        "$description": "The background of every page"
+      },
+      "raised": {
+        "$value": "{color.neutral.900}",
+        "$description": "A card or a menu"
+      },
+      "sunken": {
+        "$value": "{color.neutral.850}",
+        "$description": "A code block, a command field"
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{color.neutral.0}",
+        "$description": "Titles and text"
+      },
+      "muted": {
+        "$value": "{color.neutral.300}",
+        "$description": "Secondary text"
+      },
+      "link": {
+        "$value": "{color.neutral.0}",
+        "$description": "A link, always underlined"
+      }
+    },
+    "border": {
+      "divider": {
+        "$value": "{color.neutral.800}",
+        "$description": "A line between two parts"
+      },
+      "control": {
+        "$value": "{color.neutral.500}",
+        "$description": "The edge of a field"
+      },
+      "selected": {
+        "$value": "{color.neutral.0}",
+        "$description": "The selected item"
+      }
+    },
+    "focus": {
+      "ring": {
+        "$value": "{color.neutral.0}",
+        "$description": "The keyboard focus outline, 2 px away"
+      }
+    },
+    "action": {
+      "primary": {
+        "background": {
+          "$value": "{color.neutral.0}",
+          "$description": "The main action, one per screen"
+        },
+        "hover": {
+          "$value": "{color.neutral.200}"
+        },
+        "pressed": {
+          "$value": "{color.neutral.300}"
+        },
+        "text": {
+          "$value": "{color.neutral.1000}"
+        }
+      },
+      "secondary": {
+        "background": {
+          "$value": "{color.neutral.850}"
+        },
+        "hover": {
+          "$value": "{color.neutral.800}"
+        },
+        "pressed": {
+          "$value": "{color.neutral.800}"
+        },
+        "text": {
+          "$value": "{color.neutral.0}"
+        }
+      }
+    },
+    "feedback": {
+      "info": {
+        "background": {
+          "$value": "{color.neutral.850}"
+        },
+        "text": {
+          "$value": "{color.neutral.0}"
+        },
+        "icon": {
+          "$value": "{color.neutral.0}",
+          "$description": "A circle with an i"
+        },
+        "glyph": {
+          "$value": "{color.neutral.1000}",
+          "$description": "The sign drawn inside the icon"
+        }
+      },
+      "success": {
+        "background": {
+          "$value": "{color.neutral.850}"
+        },
+        "text": {
+          "$value": "{color.neutral.0}"
+        },
+        "icon": {
+          "$value": "{color.green.400}",
+          "$description": "A circle with a check mark"
+        },
+        "glyph": {
+          "$value": "{color.neutral.1000}",
+          "$description": "The sign drawn inside the icon"
+        }
+      },
+      "warning": {
+        "background": {
+          "$value": "{color.neutral.850}"
+        },
+        "text": {
+          "$value": "{color.neutral.0}"
+        },
+        "icon": {
+          "$value": "{color.amber.300}",
+          "$description": "A triangle with an exclamation mark"
+        },
+        "glyph": {
+          "$value": "{color.neutral.1000}",
+          "$description": "The sign drawn inside the icon"
+        }
+      },
+      "danger": {
+        "background": {
+          "$value": "{color.neutral.850}"
+        },
+        "text": {
+          "$value": "{color.neutral.0}"
+        },
+        "icon": {
+          "$value": "{color.red.400}",
+          "$description": "An octagon with a cross"
+        },
+        "glyph": {
+          "$value": "{color.neutral.1000}",
+          "$description": "The sign drawn inside the icon"
+        }
+      }
+    },
+    "disabled": {
+      "background": {
+        "$value": "{color.neutral.850}"
+      },
+      "text": {
+        "$value": "{color.neutral.500}"
+      }
+    },
+    "brand": {
+      "shell": {
+        "$value": "{color.neutral.50}",
+        "$description": "The shell of the logo and of Orbi"
+      },
+      "band": {
+        "$value": "{color.neutral.400}",
+        "$description": "The band of the armadillo, never text"
+      }
+    }
+  }
+}
