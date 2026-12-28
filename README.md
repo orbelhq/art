@@ -70,7 +70,6 @@ A product keeps the main logo, with its name after it in a lighter weight. The f
 | Logo | File |
 | --- | --- |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="logo/products/orbel-station-reverse.svg"><img src="logo/products/orbel-station.svg" alt="Orbel Station" height="44"></picture> | [`orbel-station.svg`](logo/products/orbel-station.svg), [`-reverse.svg`](logo/products/orbel-station-reverse.svg) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="logo/products/orbel-capsule-reverse.svg"><img src="logo/products/orbel-capsule.svg" alt="Orbel Capsule" height="44"></picture> | [`orbel-capsule.svg`](logo/products/orbel-capsule.svg), [`-reverse.svg`](logo/products/orbel-capsule-reverse.svg) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="logo/products/orbel-cli-reverse.svg"><img src="logo/products/orbel-cli.svg" alt="Orbel CLI" height="44"></picture> | [`orbel-cli.svg`](logo/products/orbel-cli.svg), [`-reverse.svg`](logo/products/orbel-cli-reverse.svg) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="logo/products/orbel-docs-reverse.svg"><img src="logo/products/orbel-docs.svg" alt="Orbel Docs" height="44"></picture> | [`orbel-docs.svg`](logo/products/orbel-docs.svg), [`-reverse.svg`](logo/products/orbel-docs-reverse.svg) |
 
@@ -169,8 +168,7 @@ a project to start from is on white, and a tool shows Orbi.
 | <img src="social/github/node-framework.png" alt="node-framework" width="380"><br>[`node-framework.png`](social/github/node-framework.png) | <img src="social/github/node.png" alt="node" width="380"><br>[`node.png`](social/github/node.png) |
 | <img src="social/github/kotlin-framework.png" alt="kotlin-framework" width="380"><br>[`kotlin-framework.png`](social/github/kotlin-framework.png) | <img src="social/github/kotlin.png" alt="kotlin" width="380"><br>[`kotlin.png`](social/github/kotlin.png) |
 | <img src="social/github/cli.png" alt="cli" width="380"><br>[`cli.png`](social/github/cli.png) | <img src="social/github/station.png" alt="station" width="380"><br>[`station.png`](social/github/station.png) |
-| <img src="social/github/capsule.png" alt="capsule" width="380"><br>[`capsule.png`](social/github/capsule.png) | <img src="social/github/docs.png" alt="docs" width="380"><br>[`docs.png`](social/github/docs.png) |
-| <img src="social/github/doctrine.png" alt="doctrine" width="380"><br>[`doctrine.png`](social/github/doctrine.png) | <img src="social/github/homebrew-tap.png" alt="homebrew-tap" width="380"><br>[`homebrew-tap.png`](social/github/homebrew-tap.png) |
+| <img src="social/github/docs.png" alt="docs" width="380"><br>[`docs.png`](social/github/docs.png) | <img src="social/github/homebrew-tap.png" alt="homebrew-tap" width="380"><br>[`homebrew-tap.png`](social/github/homebrew-tap.png) |
 | <img src="social/github/art.png" alt="art" width="380"><br>[`art.png`](social/github/art.png) | <img src="social/github/orbel.png" alt="orbel" width="380"><br>[`orbel.png`](social/github/orbel.png) |
 
 To set one, open **Settings** in the repository, then **Social preview**, then **Edit**.

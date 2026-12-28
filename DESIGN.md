@@ -143,7 +143,7 @@ The shapes come from the shell: large round curves cut by a clean band. The radi
 
 - **Tone:** simple, short, exact. Say what it does, then stop. No exclamation mark, no superlative.
 - **Name:** write "Orbel" with a capital letter in a sentence. Only the logo is in lowercase.
-- **Products:** Orbel Station, Orbel Capsule, Orbel CLI. The mascot is Orbi.
+- **Products:** Orbel Station, Orbel CLI. The mascot is Orbi.
 - **Buttons:** a verb and what it does, such as "Create a project". Never "OK".
 - **Errors:** say what failed, then what to do next.
 - **Slogan:** "You write the rules. Your API keeps them."
@@ -159,7 +159,7 @@ The shapes come from the shell: large round curves cut by a clean band. The radi
 | A square | `@logo/orbel-mark.svg` |
 | 32 pixels or less | `@logo/orbel-mark-small.svg` |
 | Print in one ink | `@logo/orbel-logotype-black.svg` |
-| Station, Capsule, the command line, the documentation | The files in `logo/products/` |
+| Station, the command line, the documentation | The files in `logo/products/` |
 
 Keep an empty space around the logo as wide as the letter "o". Do not show the logotype under 80 pixels wide: use the
 symbol instead.
