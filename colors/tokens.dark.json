@@ -81,28 +81,68 @@
       }
     },
     "feedback": {
-      "success": {
+      "info": {
         "background": {
-          "$value": "{color.green.900}"
+          "$value": "{color.neutral.850}"
         },
         "text": {
-          "$value": "{color.green.300}"
+          "$value": "{color.neutral.0}"
+        },
+        "icon": {
+          "$value": "{color.neutral.0}",
+          "$description": "A circle with an i"
+        },
+        "glyph": {
+          "$value": "{color.neutral.1000}",
+          "$description": "The sign drawn inside the icon"
+        }
+      },
+      "success": {
+        "background": {
+          "$value": "{color.neutral.850}"
+        },
+        "text": {
+          "$value": "{color.neutral.0}"
+        },
+        "icon": {
+          "$value": "{color.green.400}",
+          "$description": "A circle with a check mark"
+        },
+        "glyph": {
+          "$value": "{color.neutral.1000}",
+          "$description": "The sign drawn inside the icon"
         }
       },
       "warning": {
         "background": {
-          "$value": "{color.amber.900}"
+          "$value": "{color.neutral.850}"
         },
         "text": {
-          "$value": "{color.amber.300}"
+          "$value": "{color.neutral.0}"
+        },
+        "icon": {
+          "$value": "{color.amber.300}",
+          "$description": "A triangle with an exclamation mark"
+        },
+        "glyph": {
+          "$value": "{color.neutral.1000}",
+          "$description": "The sign drawn inside the icon"
         }
       },
       "danger": {
         "background": {
-          "$value": "{color.red.900}"
+          "$value": "{color.neutral.850}"
         },
         "text": {
-          "$value": "{color.red.300}"
+          "$value": "{color.neutral.0}"
+        },
+        "icon": {
+          "$value": "{color.red.400}",
+          "$description": "An octagon with a cross"
+        },
+        "glyph": {
+          "$value": "{color.neutral.1000}",
+          "$description": "The sign drawn inside the icon"
         }
       }
     },

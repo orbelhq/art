@@ -52,7 +52,8 @@ To show the logo in the README of an Orbel repository:
 
 ## Colors
 
-Orbel is black and white. Green, amber and red only say what happened: it worked, take care, it failed.
+Orbel is black and white. Green, amber and red only appear in the icon of a message: it worked, take care, it failed.
+Each icon has its own shape, with a word next to it, so the message is clear without the color.
 
 | Color | Value | Role |
 | --- | --- | --- |
